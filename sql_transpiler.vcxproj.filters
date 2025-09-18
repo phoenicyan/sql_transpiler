@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="test.cpp" />
+    <ClCompile Include="pch.cpp" />
+    <ClCompile Include="3rdParty\fmt\format.cc">
+      <Filter>3rdParty\fmt</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="3rdParty\fmt\format.h">
+      <Filter>3rdParty\fmt</Filter>
+    </ClInclude>
+    <ClInclude Include="3rdParty\fmt\format-inl.h">
+      <Filter>3rdParty\fmt</Filter>
+    </ClInclude>
+    <ClInclude Include="3rdParty\fmt\base.h">
+      <Filter>3rdParty\fmt</Filter>
+    </ClInclude>
+    <ClInclude Include="3rdParty\fmt\ranges.h">
+      <Filter>3rdParty\fmt</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="3rdParty">
+      <UniqueIdentifier>{f60f5249-2cf8-4322-a4f4-2f65ed147154}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="3rdParty\fmt">
+      <UniqueIdentifier>{f5b2cd3a-80cf-4076-aaae-67f989e0fc51}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="3rdParty\cpp_peglib">
+      <UniqueIdentifier>{6b81e132-5e4f-4c56-9544-13c79a453088}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="3rdParty\fmt\LICENSE">
+      <Filter>3rdParty\fmt</Filter>
+    </None>
+  </ItemGroup>
+</Project>
